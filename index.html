@@ -1,0 +1,176 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Logan McGreal's Girlfriend Application 💗</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;padding:20px 12px;background:#ffe5ef;color:#87435f;font-family:Georgia,serif}
+main{max-width:620px;margin:auto;padding:25px;background:#fffafd;border:3px solid #f3a9c7;border-radius:24px;box-shadow:0 8px 25px #d98baa55}
+header{text-align:center}
+.bow{font-size:42px}
+h1{color:#d65b91;font-size:29px}
+h2{color:#d65b91}
+.notice{background:#ffedf4;padding:15px;border-radius:12px;text-align:center;margin:20px 0}
+.question{margin:18px 0}
+label{display:block;font-weight:bold;margin-bottom:8px}
+input,select,textarea{width:100%;padding:12px;border:1px solid #e8a7c2;border-radius:10px;font:15px Georgia;color:#87435f;background:white}
+textarea{min-height:75px}
+button{width:100%;padding:16px;margin-top:22px;border:0;border-radius:14px;background:#e879a8;color:white;font:bold 17px Georgia;cursor:pointer}
+#result{display:none;text-align:center;padding:20px;background:#ffedf4;border-radius:14px;margin-top:20px}
+footer{text-align:center;margin-top:25px;font-size:13px}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="bow">🎀💗🎀</div>
+<h1>LOGAN MCGREAL</h1>
+<h2>OFFICIAL GIRLFRIEND APPLICATION</h2>
+<p><i>Think you have what it takes? Apply below...</i></p>
+</header>
+
+<div class="notice">
+💌 <b>ATTENTION GIRLS!</b><br>
+Logan McGreal is officially accepting girlfriend applications! Answer honestly. Your future could depend on it.
+</div>
+
+<form id="application">
+
+<h2>♡ THE BASICS</h2>
+<div class="question">
+<label>1. Full name</label>
+<input name="Full name" required>
+</div>
+<div class="question">
+<label>2. Age</label>
+<input name="Age" type="number" min="13" max="99" required>
+</div>
+<div class="question">
+<label>3. Birthday</label>
+<input name="Birthday" type="date">
+</div>
+<div class="question">
+<label>4. Describe yourself in three words</label>
+<input name="Three words" required>
+</div>
+
+<h2>♡ GIRLFRIEND QUALIFICATIONS</h2>
+<div class="question">
+<label>5. Are you loyal?</label>
+<select name="Loyal" required>
+<option value="">Choose...</option>
+<option>Obviously 💗</option>
+<option>100% YES</option>
+</select>
+</div>
+<div class="question">
+<label>6. Are you a good texter?</label>
+<select name="Good texter" required>
+<option value="">Choose...</option>
+<option>Instant replies</option>
+<option>Pretty good</option>
+<option>Sometimes 😭</option>
+</select>
+</div>
+<div class="question">
+<label>7. Are you affectionate?</label>
+<select name="Affectionate" required>
+<option value="">Choose...</option>
+<option>YESSS 💗</option>
+<option>Very much</option>
+<option>Depends on the day</option>
+</select>
+</div>
+<div class="question">
+<label>8. Will you steal Logan's hoodies?</label>
+<select name="Hoodies" required>
+<option value="">Choose...</option>
+<option>Every single one</option>
+<option>Only the comfy ones</option>
+<option>I'll ask first</option>
+</select>
+</div>
+<div class="question">
+<label>9. Calls or texting?</label>
+<select name="Communication" required>
+<option value="">Choose...</option>
+<option>Calls 📞</option>
+<option>Texting 💬</option>
+<option>Both!</option>
+</select>
+</div>
+
+<h2>♡ GETTING TO KNOW LOGAN</h2>
+<div class="question">
+<label>10. What made you interested in Logan?</label>
+<textarea name="Interest" required></textarea>
+</div>
+<div class="question">
+<label>11. What's your favourite thing about him?</label>
+<textarea name="Favourite thing" required></textarea>
+</div>
+<div class="question">
+<label>12. What's your perfect first date?</label>
+<textarea name="Perfect date" required></textarea>
+</div>
+<div class="question">
+<label>13. Who would fall in love first?</label>
+<select name="First in love" required>
+<option value="">Choose...</option>
+<option>Me 💗</option>
+<option>Logan</option>
+<option>Both at once</option>
+</select>
+</div>
+
+<h2>♡ FINAL QUESTIONS</h2>
+<div class="question">
+<label>14. Why should Logan choose you?</label>
+<textarea name="Why choose you" required></textarea>
+</div>
+<div class="question">
+<label>15. How much do you like Logan? (1–10)</label>
+<input name="Rating" type="number" min="1" max="10" required>
+</div>
+<div class="question">
+<label>16. Do you agree to be loyal and communicate?</label>
+<select name="Agreement" required>
+<option value="">Choose...</option>
+<option>I AGREE 💗</option>
+</select>
+</div>
+
+<button type="submit">SUBMIT GIRLFRIEND APPLICATION 💌</button>
+</form>
+
+<div id="result">
+<div style="font-size:45px">💗🎀💗</div>
+<h2>APPLICATION RECEIVED!</h2>
+<p>Your girlfriend application for Logan McGreal has been submitted!</p>
+<h3>STATUS: UNDER REVIEW 👀</h3>
+<p>Good luck, applicant! 💌</p>
+</div>
+
+<footer>
+Made with love ♡<br>
+LOGAN MCGREAL RECRUITMENT 2026
+</footer>
+</main>
+
+<script>
+document.getElementById("application").addEventListener("submit",function(e){
+e.preventDefault();
+const answers=new FormData(this);
+const body=Array.from(answers.entries()).map(([k,v])=>k+": "+v).join("\n\n");
+const subject="New Logan McGreal Girlfriend Application";
+document.getElementById("result").style.display="block";
+this.style.display="none";
+window.location.href="mailto:Loganmcgreal27@gmail.com?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(body);
+window.scrollTo({top:0,behavior:"smooth"});
+});
+</script>
+</body>
+</html>
